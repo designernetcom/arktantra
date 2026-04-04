@@ -80,7 +80,7 @@
     --heading-font: "Space Grotesk", sans-serif;
     --body-font: "Inter", sans-serif;
   /* Font Size Variable Start */
-    --heading-one: clamp(2.5rem, -2.2308rem + 9.8558vw, 7.625rem);
+    --heading-one: clamp(2.5rem, -3.2308rem + 8.8558vw, 6.625rem);
     --heading-two: clamp(2rem, 0.8462rem + 2.4038vw, 3.25rem);
     --heading-three: clamp(1.5rem, 0.6923rem + 1.6827vw, 2.375rem);
     --heading-four: clamp(1.5rem, 1.1538rem + 0.7212vw, 1.875rem);
@@ -120,6 +120,7 @@
     --size-7: 1.75rem;
     --size-705: 1.875rem;
     --size-8: 2rem;
+    /* --size-8: 12rem; */
     --size-9: 2.25rem;
     --size-10: 2.5rem;
     --size-11: 2.75rem;
@@ -1409,7 +1410,7 @@ input:focus-visible {
 }
 
 .hover-bg-main-two-600:hover {
-    background-color: var(--main-two-600) !important;
+    background-color: rgba(255, 169, 10, 0.696) !important;
 }
 
 .hover-bg-main-two-700:hover {
@@ -1577,7 +1578,7 @@ input:focus-visible {
 }
 
 .section-bg {
-    background-color: #F6F5F3;
+    background-color: #000000;
 }
 
 .section-bg-two {
@@ -2445,7 +2446,7 @@ input:focus-visible {
     background: linear-gradient(90deg, hsl(34.34deg 100% 54.22%) 0%, hsl(23.26deg 100% 50%) 100%);
     -webkit-background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
-    font-size: 100px !important;
+    /* font-size: 100px !important; */
 }
 
 .text--white {
@@ -5358,14 +5359,14 @@ input:focus-visible {
 }
 
 .py-120 {
-    padding-block-start: 80px;
+    padding-block-start: 90px;
     padding-block-end: 80px;
 }
 
 @media (min-width: 992px) {
     .py-120 {
-        padding-block-start: 120px;
-        padding-block-end: 120px;
+                padding-block-start: 80px;
+        padding-block-end: 60px;
     }
 }
 
@@ -6921,7 +6922,7 @@ input:focus-visible {
 
 @media (min-width: 1500px) {
     .banner {
-        padding: 250px 0;
+        padding: 180px 0;
     }
 }
 
@@ -6937,7 +6938,9 @@ input:focus-visible {
 
 .banner-right-content {
     transform: translateY(24px);
-    margin-top: 24px;
+        /* margin-top: 165px; */
+    /* margin-left: 165px; */
+    /* margin-right: -85px; */
 }
 
 /* Banner Css End */
@@ -7269,7 +7272,7 @@ input:focus-visible {
 /* creative team section css end */
 /* ====================== Contact One section start ============================== */
 .blur-bg-white {
-    background: #FFFFFF3B;
+    background: #ffffff;
     border: 1px solid #FFFFFF4F;
     backdrop-filter: blur(145px);
 }
@@ -7613,6 +7616,10 @@ input:focus-visible {
     height:315px; 
     border-radius:10px; 
     overflow:hidden;
+}
+
+.gradient-bg-main-white {
+    background: #fff;
 }
 
 /* ================================== rtl css End ================================== */
