@@ -5366,8 +5366,8 @@ input:focus-visible {
 
 @media (min-width: 992px) {
     .py-120 {
-                padding-block-start: 80px;
-        padding-block-end: 60px;
+                padding-block-start: 60px;
+        padding-block-end: 100px;
     }
 }
 
@@ -7689,6 +7689,16 @@ input:focus-visible {
   .partners-grid {
     grid-template-columns: 1fr;
   }
+}
+
+
+/* Mobile View */
+@media (max-width: 768px) {
+
+    .banner {
+    /* padding: 160px 0; */
+    margin-bottom: -170px;
+}
 }
 
 /* ================================== rtl css End ================================== */
