@@ -84,7 +84,7 @@
     --heading-two: clamp(2rem, 0.8462rem + 2.4038vw, 3.25rem);
     --heading-three: clamp(1.5rem, 0.6923rem + 1.6827vw, 2.375rem);
     --heading-four: clamp(1.5rem, 1.1538rem + 0.7212vw, 1.875rem);
-    --heading-five: clamp(1.25rem, 1.0192rem + 0.4808vw, 1.5rem);
+    --heading-five: clamp(1.25rem, 15px + 0.4808vw, 1.5rem);
     --heading-six: clamp(1rem, 0.769rem + 0.6813vw, 1.25rem);
   /* Font Size End */
   /* template main color */
@@ -286,7 +286,8 @@
     }
 
     .sm-device-link-bg .nav-link.active {
-        background: linear-gradient(90deg, hsl(var(--main)) 0%, hsl(var(--main-two)) 100%) !important;
+        /* background: linear-gradient(90deg, hsl(var(--main)) 0%, hsl(var(--main-two)) 100%) !important; */
+        background: linear-gradient(90deg, hsl(42.67deg 99.12% 55.49%) 0%, hsl(31.52deg 93.13% 54.31%) 100%);
     }
 }
 
@@ -2716,7 +2717,7 @@ input:focus-visible {
 /* ================================= Classes Css Start =========================== */
 @media screen and (min-width: 425px) and (max-width: 575px) {
     .col-xs-6 {
-        width: 50%;
+        width: 98%;
     }
 }
 
@@ -7626,7 +7627,8 @@ input:focus-visible {
 
 
 .partners-section {
-  padding: 80px 0;
+  /* padding: 80px 0; */
+  padding-top: 60px;
   background: #000000;
   text-align: center;
 }
